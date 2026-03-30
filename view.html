@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>View Reservations</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h2>View Reservations</h2>
+
+  <!-- 🔍 Search -->
+  <input type="text" id="search" placeholder="Search by name" onkeyup="searchReservation()">
+
+  <!-- 📋 Table -->
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Train</th>
+        <th>Date</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+
+    <tbody id="reservationTable"></tbody>
+  </table>
+
+  <br>
+  <button onclick="window.location.href='dashboard.html'">⬅ Back</button>
+
+</div>
+
+<script src="view.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Book Reservation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Book / Edit Reservation</h2>
+
+  <input type="text" id="name" placeholder="Name"><br>
+
+  <select id="train">
+    <option value="">Select Train</option>
+    <option>Rajdhani Express</option>
+    <option>Shatabdi Express</option>
+    <option>Duronto Express</option>
+    <option>Garib Rath</option>
+    <option>Superfast Express</option>
+  </select><br>
+
+  <input type="date" id="date"><br>
+
+  <button onclick="bookReservation()">Save</button>
+</div>
+
+<script src="booking.js"></script>
+<script>
+  loadEditData();
+</script>
+
+</body>
+</html>
